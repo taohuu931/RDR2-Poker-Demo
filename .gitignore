@@ -72,3 +72,7 @@ Plugins/*/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# External plugin (install separately from GitHub)
+Plugins/VibeUE/
+Content/Python/__pycache__/
